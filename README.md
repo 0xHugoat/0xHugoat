@@ -72,11 +72,6 @@ Projet de reproduction d'une interface de réseau social.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=0xHugoat&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xHugoat&layout=compact&theme=transparent&hide_border=true" />
-
-<br/>
 
 <img width="70%" src="https://streak-stats.demolab.com?user=0xHugoat&theme=transparent&hide_border=true" />
 
