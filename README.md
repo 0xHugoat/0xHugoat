@@ -16,19 +16,11 @@
 
 ---
 
-## À propos de moi
+## À propos
 
-Salut ! Moi c'est Hugo, étudiant et développeur en apprentissage.
+Étudiant en développement web à Garage404, je me spécialise en front-end et back-end (HTML, CSS, JavaScript, PHP, SQL).
 
-Je m'intéresse particulièrement au développement web, à la programmation et à la création de projets interactifs.
-
-- 💻 Développement web et programmation
-- 🌱 J'améliore mes compétences à travers des projets personnels
-- 🔨 J'aime apprendre en construisant des applications concrètes
-- 🎯 Mon objectif : devenir développeur et créer des projets utiles
-
----
-
+Je développe des projets concrets pour mettre en pratique ce que j'apprends et gagner en autonomie. Je suis à la recherche d'opportunités d'un stage du 15/03/2027 au 09/04/2027 pour évoluer dans un environnement professionnel.
 
 ## 🛠️ Technologies & outils
 
