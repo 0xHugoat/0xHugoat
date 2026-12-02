@@ -90,24 +90,4 @@ Projet de reproduction d'une interface de réseau social.
 
 </div>
 
----
 
-## 🐍 Mon activité GitHub
-
-<div align="center">
-
-![GitHub Contribution Snake](https://raw.githubusercontent.com/0xHugoat/0xHugoat/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only)
-
-![GitHub Contribution Snake](https://raw.githubusercontent.com/0xHugoat/0xHugoat/output/github-contribution-grid-snake.svg#gh-light-mode-only)
-
-</div>
-
----
-
-<div align="center">
-
-### Merci d'être passé sur mon profil !
-
-`0xHugoat` · Toujours apprendre, toujours construire.
-
-</div>
