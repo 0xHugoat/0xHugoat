@@ -66,12 +66,11 @@ Projet de reproduction d'une interface de réseau social.
 
 [Voir le projet](https://github.com/0xHugoat/Clone-insta)
 
----
+
 
 ##  Statistiques GitHub
 
 <div align="center">
-
 
 <img width="70%" src="https://streak-stats.demolab.com?user=0xHugoat&theme=transparent&hide_border=true" />
 
