@@ -6,7 +6,7 @@
 
 ### `Étudiant développeur · Web Development`
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Bienvenue+sur+mon+profil+GitHub;Je+construis+des+projets+web;J'apprends+%2C+je+code+%2C+je+progresse." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Bienvenue+sur+mon+profil+GitHub;Frontend/Backend;web+developer." alt="Typing SVG" />
 
 <br/>
 
