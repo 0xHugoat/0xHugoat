@@ -22,7 +22,7 @@
 
 Je développe des projets concrets pour mettre en pratique ce que j'apprends et gagner en autonomie. Je suis à la recherche d'opportunités d'un stage du 15/03/2027 au 09/04/2027 pour évoluer dans un environnement professionnel.
 
-## 🛠️ Technologies & outils
+##  Technologies & outils
 
 ### Langages & développement
 
@@ -49,7 +49,7 @@ Je développe des projets concrets pour mettre en pratique ce que j'apprends et 
 </p>
 
 
-## 🚀 Mes projets
+##  Mes projets
 
 ### Drum-Pad
 Projet interactif autour de la création de sons et de rythmes.
@@ -68,7 +68,7 @@ Projet de reproduction d'une interface de réseau social.
 
 ---
 
-## 📊 Statistiques GitHub
+##  Statistiques GitHub
 
 <div align="center">
 
